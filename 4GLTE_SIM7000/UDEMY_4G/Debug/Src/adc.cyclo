@@ -1,0 +1,3 @@
+../Src/adc.c:9:6:pc2_adc_init	1
+../Src/adc.c:30:6:start_convertion	1
+../Src/adc.c:38:10:adc_read	2

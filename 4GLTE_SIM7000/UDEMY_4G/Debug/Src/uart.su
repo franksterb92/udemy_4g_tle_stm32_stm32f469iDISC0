@@ -1,0 +1,7 @@
+C:/Users/lastk/OneDrive/Documents/STM32_Workspace/4GLTE_SIM7000/F469I_ArmHeader/core_cm4.h:1688:22:__NVIC_EnableIRQ	16	static
+../Src/uart.c:17:5:__io_putchar	16	static
+../Src/uart.c:24:6:debug_uart_init	8	static
+../Src/uart.c:61:6:sim7600_uart_init	8	static
+../Src/uart.c:98:13:uart_write	16	static
+../Src/uart.c:106:17:compute_baud	16	static
+../Src/uart.c:111:13:set_baud	24	static

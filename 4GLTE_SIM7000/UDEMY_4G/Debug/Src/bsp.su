@@ -1,0 +1,8 @@
+../Src/bsp.c:10:6:green_led_init	4	static
+../Src/bsp.c:18:6:orange_led_init	4	static
+../Src/bsp.c:26:6:green_led_on	4	static
+../Src/bsp.c:31:6:green_led_off	4	static
+../Src/bsp.c:36:6:orange_led_on	4	static
+../Src/bsp.c:41:6:orange_led_off	4	static
+../Src/bsp.c:46:6:button_init	4	static
+../Src/bsp.c:54:6:get_btn_state	4	static
