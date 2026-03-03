@@ -51,12 +51,12 @@ void buffer_clear(portType uart){
 
 	case DEBUG_PORT:
 		memset(_rx_buffer1->buffer,"\0",UART_BUFFER_SIZE);
-		_rx_buffer1 = 0;
+		_rx_buffer1->head = 0;
 		break;
 
 	case SIM7600_PORT:
 		memset(_rx_buffer2->buffer,"\0",UART_BUFFER_SIZE);
-		_rx_buffer2 = 0;
+		_rx_buffer2->head = 0;
 		break;
 	}
 }
@@ -297,3 +297,4 @@ void USART6_IRQHandler(void){
 
 	sim7600_uart_callback();
 }
+
