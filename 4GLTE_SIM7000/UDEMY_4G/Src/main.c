@@ -46,7 +46,7 @@ int main(void)
 	while(1){
 
 
-		buffer_send_string("helloboobspussy\n\r",DEBUG_PORT);
+		buffer_send_string("hello\n\r",DEBUG_PORT);
 		buffer_send_string("hello\n\r",SIM7600_PORT);
 		delay(1);
 
